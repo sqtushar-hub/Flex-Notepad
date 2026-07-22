@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flex Notepad — Privacy Policy</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+<style>
+  :root {
+    --bg: #f4f8fb;
+    --surface: #ffffff;
+    --ink: #16232b;
+    --ink-soft: #52626c;
+    --line: #dce7ee;
+    --accent: #0277bd;
+    --accent-bar: #54c5f8;
+    --shadow: 0 1px 2px rgba(20, 50, 70, .04), 0 8px 30px rgba(20, 50, 70, .06);
+    --maxw: 42rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1519;
+      --surface: #161e24;
+      --ink: #e7eef2;
+      --ink-soft: #9fb0ba;
+      --line: #263139;
+      --accent: #7fd6ff;
+      --accent-bar: #54c5f8;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 30px rgba(0,0,0,.35);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
+
+  header {
+    display: flex; align-items: center; gap: .85rem;
+    padding-bottom: 1.5rem; margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .mark {
+    width: 2.6rem; height: 2.6rem; flex: none;
+    border-radius: .7rem; background: var(--accent-bar);
+    display: grid; place-items: center; font-size: 1.4rem;
+    box-shadow: var(--shadow);
+  }
+  .title { font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 1.35rem; letter-spacing: -.01em; }
+  .title small { display: block; font-family: system-ui, sans-serif;
+    font-weight: 500; font-size: .72rem; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--ink-soft); margin-top: .15rem; }
+
+  .lede {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.28rem; line-height: 1.5; letter-spacing: -.01em;
+    text-wrap: balance; margin: 0 0 .6rem;
+  }
+  .eff { font-size: .82rem; color: var(--ink-soft); margin: 0 0 2.5rem;
+    letter-spacing: .02em; }
+
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.12rem; letter-spacing: -.01em;
+    margin: 2.4rem 0 .5rem; padding-top: .3rem;
+  }
+  h2 .n { color: var(--accent); font-variant-numeric: tabular-nums;
+    font-size: .8em; margin-right: .55rem; }
+  p { margin: .5rem 0; color: var(--ink); }
+  p + p { margin-top: .75rem; }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  strong { font-weight: 650; }
+  code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+    font-size: .9em; background: var(--surface); border: 1px solid var(--line);
+    border-radius: .3rem; padding: .05rem .35rem; }
+
+  .callout {
+    background: var(--surface); border: 1px solid var(--line);
+    border-left: 3px solid var(--accent-bar);
+    border-radius: .7rem; padding: 1.1rem 1.25rem; margin: 1.4rem 0;
+    box-shadow: var(--shadow); color: var(--ink-soft); font-size: .95rem;
+  }
+  .callout strong { color: var(--ink); }
+
+  ul { margin: .5rem 0; padding-left: 1.15rem; }
+  li { margin: .35rem 0; padding-left: .2rem; }
+  li::marker { color: var(--accent-bar); }
+
+  footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+    font-size: .82rem; color: var(--ink-soft); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark" aria-hidden="true">📝</div>
+    <div class="title">Flex Notepad<small>Privacy Policy</small></div>
+  </header>
+
+  <p class="lede">Flex Notepad keeps everything you write on your own device. It has no account, no servers, and collects nothing about you.</p>
+  <p class="eff">Effective 22 July 2026 · applies to the Flex Notepad Android app</p>
+
+  <div class="callout">
+    <strong>The short version:</strong> your notes, your settings, and any background photo you choose stay on your phone. Nothing is uploaded, shared, or sold. There is no analytics, no advertising, and no tracking of any kind.
+  </div>
+
+  <h2><span class="n">1</span>Information we collect</h2>
+  <p>None. Flex Notepad does not ask you to sign in, does not create an account, and does not gather your name, email, location, contacts, or device identifiers. We have no servers, so there is nowhere for your information to be sent.</p>
+
+  <h2><span class="n">2</span>Where your notes live</h2>
+  <p>Every note you write — its title, text, and timestamp — is saved in a private database <strong>on your device only</strong>. Your appearance settings (theme, accent colour, and background choice) are stored the same way. This data never leaves your phone, and we cannot see it.</p>
+
+  <h2><span class="n">3</span>Files and photos you choose</h2>
+  <p>Two features open your phone's built-in file picker:</p>
+  <ul>
+    <li><strong>Import a text file</strong> — when you tap the import button, Android lets you pick a <code>.txt</code> file. The app reads only the file you select and saves its contents as a new note.</li>
+    <li><strong>Background photo</strong> — when you choose a background, the app copies the single image you pick into its own private storage so it can show it behind your notes.</li>
+  </ul>
+  <p>The app can only ever see the one file or photo you deliberately pick. It cannot browse your gallery or storage on its own, and nothing you pick is uploaded anywhere.</p>
+
+  <h2><span class="n">4</span>Internet and permissions</h2>
+  <p>Flex Notepad works fully offline. It does not transmit any data over the internet, and it requests no access to your camera, microphone, location, contacts, or accounts.</p>
+
+  <h2><span class="n">5</span>Children's privacy</h2>
+  <p>Because the app collects no personal information from anyone, it collects none from children. It is safe for users of any age.</p>
+
+  <h2><span class="n">6</span>Changes to this policy</h2>
+  <p>If the app changes in a way that affects this policy, we will update this page and revise the effective date above. Continued use of the app after a change means you accept the updated policy.</p>
+
+  <h2><span class="n">7</span>Contact</h2>
+  <p>Questions about this policy or the app? Reach us at <a href="mailto:sqtushar@gmail.com">sqtushar@gmail.com</a>.</p>
+
+  <footer>
+    Flex Notepad · published by KVMS · this policy covers the Android application only.
+  </footer>
+</div>
+</body>
+</html>
